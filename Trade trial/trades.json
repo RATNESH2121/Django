@@ -1,0 +1,12 @@
+{
+    "portfolio": {
+        "NIFTY 27200 CE": {
+            "entry_time": "2026-02-14 13:33:43",
+            "entry_price": 27232.35,
+            "quantity": 50,
+            "action": "BUY",
+            "status": "OPEN"
+        }
+    },
+    "history": []
+}

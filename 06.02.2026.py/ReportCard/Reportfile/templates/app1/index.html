@@ -1,0 +1,80 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratnesh | Portfolio</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<style>
+    .contain{
+        padding-left: 450px;
+    }
+</style>
+<body >
+    
+    <h1 class="contain">DAV PUBLIC SCHOOL</h1>
+    <h2 class="contain">     Student Information</h2>
+<hr>
+    <p class="contain">
+        Name: {{ student_name }} <br>
+        Roll Number: {{ roll_no }} <br>
+        Class: {{ class_name }}
+    </p>
+<hr>
+    <h2 class="contain">Subject Details</h2>
+    <div class="contain">
+    {% for sub in subjects %}
+        {{ sub.name }} - {{ sub.marks }}/{{ sub.total }}  {{sub.grade}}<br>
+    {% endfor %}
+    </div>
+<hr>
+    <h2 class="contain" >Overall Performance</h2>
+
+    <h3 class="contain">Total Marks: {{ total_marks }}</h3>
+    <h3 class="contain">Percentage: {{ percentage }}%</h3>
+    
+    {% if percentage >= 75 %}
+    <h3 class="contain">First Division</h3>
+
+    {% elif percentage >= 60 and percentage < 75 %}
+    <h3 class="contain">Second Division</h3>
+
+    {% else %}
+    <h3 class="contain">Third Division</h3>
+    {% endif %}
+<hr>
+    <h2 class="contain">Strengths</h2>
+    <h3 class="contain">(Subjects with 85+ marks)</h3>
+
+<h4>
+    <div class="contain">
+  {% for sub in subjects %}
+    {% if sub.marks > 85 %}
+        {{ sub.name }} - {{ sub.marks }} <br>
+    {% endif %}
+{% endfor %}
+</div>
+</h4>
+
+
+
+<h2 class="contain">Need Improvement </h2>
+<h3 class="contain">Subjects below 75 Marks</h3>
+<h5 class="contain">
+    {% for sub in subjects %}
+      {% if sub.marks < 75 %}
+            {{sub.name}} - {{sub.marks}}
+        {%endif%}
+    {% endfor %}
+</h5>
+
+<h5 class="contain"> 
+    Principal SIgnature: _____________________________________-
+    Date: 06/02/2026
+</h5>
+<hr>
+</body>
+</html>

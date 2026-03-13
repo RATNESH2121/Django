@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Index 3</h2>
+
+    {% block new %}
+        Name: {{ student_name }} <br>
+        roll_number: {{ roll_number }} <br>
+
+        {% for sub in subjects %}
+            <br>
+            {% if sub.marks > 85 %}
+            <br>
+                {{ sub.name }}- {{ sub.marks }}
+
+            {% elif sub.marks >= 75 %}
+                {{sub.marks}}-{{sub.name}}
+            
+            {%else%}
+                <p>No need to improve</p>
+            {%endif%}
+        {% endfor %}
+    {% endblock new %}
+
+    <script src="index.js"></script>
+</body>
+</html>

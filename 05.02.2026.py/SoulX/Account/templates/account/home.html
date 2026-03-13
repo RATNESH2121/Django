@@ -1,0 +1,10 @@
+{% if user.is_authenticated %}
+<h2>Welcome {{ user.username }}</h2>
+<form action="{% url 'logout' %}" method="post">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
+{% else %}
+<h2>Welcome Guest</h2>
+<a href="{% url 'login_view' %}">Login</a> | <a href="{% url 'signup' %}">Signup</a>
+{% endif %}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        footer {
+            background-color: red;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #555;
+        }
+    </style>
+</head>
+
+<body>
+    {% include 'app2/nav.html' %}
+    <header>
+        <h1>{% block heading %}Base head {% endblock heading %} </h1>
+        <li>{% block item4 %}base items{% endblock item4 %}</li>
+    </header>
+    <main>
+        {% block content %}
+        
+        <h1>BASE2</h1>
+        {% endblock content %}
+
+
+
+        
+    </main>
+
+    {% block new %}
+        <h3>Name: {{ data.name }}</h3>
+        <h3>AGe: {{ data.age }}</h3>
+    {% endblock new %}
+    {% include 'app2/footer.html' %}
+     {% block new %}
+        
+    {% endblock new %}   
+    
+</body>
+
+</html>

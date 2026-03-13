@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratnesh | Portfolio</title>
+
+    <!-- CSS from static -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img 
+            src="{% static 'images/p1.jpeg' %}" 
+            alt="Profile image" 
+            class="profile-img"
+        >
+        <h1>Ratnesh</h1>
+        <p>Pursuing Computer Science and Engineering</p>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a BTech CSE student who loves learning from books,
+            building projects, and explaining complex tech in simple ways.
+        </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Gramin Setu Projet</h3>
+            <p>A Project for rural development .</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Django Web App</h3>
+            <p>Basic Django project with authentication and static files.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: ratneshaugustus@gmail.com</p>
+        <p>Instagram: @ig_ratnesh</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Ratnesh. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+telethon
+pandas
+colorama
+pya3
+requests
+yfinance

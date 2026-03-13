@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 70%;       /* circle */
+    object-fit: cover;       /* no distortion */
+    margin-bottom: 15px;
+    border: 3px solid #fff;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    border-bottom: 2px solid #111;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* PROJECT CARDS */
+.projects div {
+    background: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}

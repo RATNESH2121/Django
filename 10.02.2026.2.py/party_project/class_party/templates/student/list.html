@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    {% comment %} templates -> employee -> list.html {% endcomment %}
+
+
+
+    <h2>Student LIst</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Action 1</th>
+            <th>Action 2</th>
+        </tr>
+        {% for emp in employees %}
+        <tr>
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.age }}</td>
+            <td>{{ emp.email }}</td>
+            <td>
+                <a href="{% url 'update_student' emp.id %}">Update</a>
+            </td>
+            <td>
+                <a href="{% url 'delete_student' emp.id %}">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <a href="{% url 'student_create' %}">Add Student</a>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
